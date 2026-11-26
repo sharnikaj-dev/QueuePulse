@@ -1,0 +1,20 @@
+[project]
+name = "queuepulse"
+version = "0.1.0"
+description = "Fault-tolerant background job worker and scheduler engine backed by MySQL/SQLite"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+mysql = ["pymysql>=1.1.0"]
+dev = ["pytest>=8.0.0", "mypy>=1.11.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+packages = ["src"]
